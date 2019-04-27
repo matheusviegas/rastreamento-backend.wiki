@@ -84,6 +84,6 @@ para baixo com o dedo) dentro da tela de detalhamento do pacote
 |---|---|---|
 | _id | String | Identificador da atualização de status
 | local | String | Cidade onde o pacote se encontra
-| tipo  | Array(String) | Descrição da atualização de status
+| tipo  | String | Descrição da atualização de status
 | createdAt | Timestamp | Data de criação do registro
 | updatedAt | Timestamp | Data de atualização do registro
