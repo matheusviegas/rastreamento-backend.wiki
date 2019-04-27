@@ -66,3 +66,24 @@ para baixo com o dedo) dentro da tela de detalhamento do pacote
 
 * Acesso: https://play.google.com/store/apps/details?id=com.rastreamentoapp
 * Código fonte: https://github.com/matheusviegas/rastreamento-mobile
+
+### 5. Modelagem MongoDB
+
+##### 5.1. Pacote
+| Campo | Tipo | Descrição
+|---|---|---|
+| _id | String | Identificador do Pacote
+| codigo | String | Código do pacote
+| atualizacoes  | Array(String) | Lista dos ID's das atualizações
+| createdAt | Timestamp | Data de criação do registro
+| updatedAt | Timestamp | Data de atualização do registro
+
+
+##### 5.2. Atualização
+| Campo | Tipo | Descrição
+|---|---|---|
+| _id | String | Identificador da atualização de status
+| local | String | Cidade onde o pacote se encontra
+| tipo  | Array(String) | Descrição da atualização de status
+| createdAt | Timestamp | Data de criação do registro
+| updatedAt | Timestamp | Data de atualização do registro
